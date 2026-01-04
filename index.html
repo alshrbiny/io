@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maher Alshrbiny | Web Developer & MikroTik Specialist</title>
+    <meta name="description"
+        content="Portfolio of Maher Alshrbiny, a Web Developer and MikroTik Specialist with 10+ years of experience in high-performance web systems and network solutions.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">Maher<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about" data-i18n="nav_about">About</a>
+                <a href="#skills" data-i18n="nav_skills">Skills</a>
+                <a href="#projects" data-i18n="nav_projects">Projects</a>
+                <a href="#experience" data-i18n="nav_experience">Experience</a>
+                <a href="#services" data-i18n="nav_services">Services</a>
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#experience" data-i18n="nav_experience">Experience</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="greeting" data-i18n="hero_greeting">Hello, I'm</span>
+                <h1 class="hero-name" data-i18n="hero_name">Maher Alshrbiny</h1>
+                <h2 class="hero-title"><span data-i18n="hero_title_1">Web Developer &</span> <span class="highlight"
+                        data-i18n="hero_title_2">MikroTik Specialist</span></h2>
+                <p class="hero-description" data-i18n="hero_desc">
+                    Combining advanced web development expertise with robust network engineering.
+                    I build high-performance digital solutions and reliable network infrastructures focused on speed,
+                    security, and scalability.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-i18n="btn_projects">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="btn_contact">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_about">About Me</h2>
+            <div class="about-content">
+                <div class="about-image fade-in-left">
+                    <img src="img/profile.png" alt="Maher Alshrbiny" class="profile-photo">
+                </div>
+                <div class="about-text fade-in-right">
+                    <p data-i18n="about_p1">
+                        With over 10 years of hands-on experience, my passion for technology is rooted deeply in
+                        childhood curiosity and has evolved into a professional pursuit of precision and mastery. I
+                        combine strong imagination with integrity to deliver scientific solutions that stand the test of
+                        time.
+                    </p>
+                    <p data-i18n="about_p2">
+                        My focus is unwavering: speed, quality, and reliability. Whether I am architecting a corporate
+                        web platform or configuring a complex MikroTik network for an ISP, I bring a level of dedication
+                        that ensures every system I touch is optimized for peak performance. I have successfully
+                        collaborated with both large companies and individual clients to solve technical challenges with
+                        innovative approaches.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label" data-i18n="label_location">Location:</span>
+                            <span class="detail-value" data-i18n="value_location">Khartoum</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-i18n="label_experience">Experience:</span>
+                            <span class="detail-value" data-i18n="value_experience">10+ Years</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-i18n="label_availability">Availability:</span>
+                            <span class="detail-value" data-i18n="value_availability">Full-Time Freelance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_skills">Technical Expertise</h2>
+            <div class="skills-grid">
+
+                <!-- Web Development -->
+                <div class="skill-category fade-in-up">
+                    <h3 data-i18n="skill_cat_web">Web Development</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span data-i18n="skill_responsive">Responsive Design</span>
+                        <span data-i18n="skill_dashboards">Dashboards</span>
+                        <span data-i18n="skill_landing">Landing Pages</span>
+                        <span data-i18n="skill_corporate">Corporate Websites</span>
+                        <span data-i18n="skill_ecommerce">E-commerce Platforms</span>
+                    </div>
+                </div>
+
+                <!-- MikroTik & Networking -->
+                <div class="skill-category fade-in-up" style="transition-delay: 0.1s;">
+                    <h3 data-i18n="skill_cat_network">MikroTik & Networking (Advanced)</h3>
+                    <div class="skill-tags">
+                        <span data-i18n="skill_hotspot">Hotspot Systems</span>
+                        <span>PPPoE</span>
+                        <span data-i18n="skill_loadbalance">Load Balancing</span>
+                        <span data-i18n="skill_failover">Failover</span>
+                        <span data-i18n="skill_firewall">Firewall Configuration</span>
+                        <span data-i18n="skill_vpn">VPN Solutions</span>
+                    </div>
+                </div>
+
+                <!-- Electronic Maintenance -->
+                <div class="skill-category fade-in-up" style="transition-delay: 0.2s;">
+                    <h3 data-i18n="skill_cat_maintenance">Electronic Maintenance</h3>
+                    <div class="skill-tags">
+                        <span data-i18n="skill_pc">Computers & Laptops</span>
+                        <span data-i18n="skill_mobile">Mobile Phones</span>
+                        <span data-i18n="skill_screens">Screens</span>
+                        <span data-i18n="skill_industrial">Industrial Devices</span>
+                        <span data-i18n="skill_hardware">Hardware Repair</span>
+                        <span data-i18n="skill_software">Software Troubleshooting</span>
+                        <span data-i18n="skill_soldering">Electronic Soldering</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="workshop-note fade-in-up">
+                <p><em data-i18n="workshop_note">* My workshop is fully equipped with modern, professional-grade tools
+                        for precision maintenance.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_services">Services Offered</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in-up">
+                    <div class="service-icon">💻</div>
+                    <h3 data-i18n="service_web_title">Professional Web Development</h3>
+                    <p data-i18n="service_web_desc">Custom websites and applications built for performance, SEO, and
+                        user engagement.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon">📡</div>
+                    <h3 data-i18n="service_net_title">MikroTik Network Design</h3>
+                    <p data-i18n="service_net_desc">Advanced network deployment, ISP solutions, load balancing, and
+                        secure hotspot systems.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon">🌐</div>
+                    <h3 data-i18n="service_isp_title">Internet Systems & ISP Solutions</h3>
+                    <p data-i18n="service_isp_desc">Comprehensive solutions for Cafés, Public Networks, and large
+                        Institutions.</p>
+                </div>
+                <div class="service-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon">🔧</div>
+                    <h3 data-i18n="service_repair_title">Device Maintenance & Repair</h3>
+                    <p data-i18n="service_repair_desc">Expert hardware and software repair for computers, mobiles, and
+                        industrial electronics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_projects">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card fade-in-up">
+                    <div class="project-content">
+                        <h3 data-i18n="proj_1_title">ISP Management Dashboard</h3>
+                        <p data-i18n="proj_1_desc">A comprehensive web-based dashboard for managing internet service
+                            provider clients, bandwidth allocation, and billing cycles efficiently.</p>
+                        <div class="project-meta">
+                            <span data-i18n="meta_webapp">Web App</span>
+                            <span data-i18n="meta_network">Network Integration</span>
+                        </div>
+                        <a href="#" class="project-link"><span data-i18n="view_details">View Details</span> &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="project-content">
+                        <h3 data-i18n="proj_2_title">Multi-WAN Load Balancing Setup</h3>
+                        <p data-i18n="proj_2_desc">Advanced MikroTik configuration for a large educational institution,
+                            ensuring 99.9% uptime through failover and load balancing protocols.</p>
+                        <div class="project-meta">
+                            <span data-i18n="meta_networking">Networking</span>
+                            <span data-i18n="meta_infra">Infrastructure</span>
+                        </div>
+                        <a href="#" class="project-link"><span data-i18n="view_details">View Details</span> &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="project-content">
+                        <h3 data-i18n="proj_3_title">E-commerce Electronics Store</h3>
+                        <p data-i18n="proj_3_desc">A responsive, high-conversion e-commerce platform for electronic
+                            components, featuring real-time inventory and secure payment gateways.</p>
+                        <div class="project-meta">
+                            <span data-i18n="meta_ecommerce">E-commerce</span>
+                            <span data-i18n="meta_fullstack">Full Stack</span>
+                        </div>
+                        <a href="#" class="project-link"><span data-i18n="view_details">View Details</span> &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_experience">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date" data-i18n="exp_date_present">Present</span>
+                        <h3 data-i18n="exp_1_title">Full-Time Freelance Developer & Network Specialist</h3>
+                        <p data-i18n="exp_1_desc">Delivering tailored technical solutions for a diverse range of clients
+                            including Internet Service Providers, schools, and private businesses. Specializing in
+                            high-availability network design and custom web applications.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date" data-i18n="exp_date_past">Past Highlights</span>
+                        <h3 data-i18n="exp_2_title">Network Engineer for Educational Institutions</h3>
+                        <p data-i18n="exp_2_desc">Deployed scalable hotspot systems and firewall configurations to
+                            secure campus networks and manage distinct user groups efficiently.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date" data-i18n="exp_date_past">Past Highlights</span>
+                        <h3 data-i18n="exp_3_title">Information Technology Consultant</h3>
+                        <p data-i18n="exp_3_desc">Provided comprehensive maintenance services for enterprise hardware
+                            and implemented software solutions to streamline business operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section id="objective" class="section bg-accent">
+        <div class="container">
+            <div class="objective-content fade-in-up">
+                <h2 data-i18n="section_objective">Career Objective</h2>
+                <p data-i18n="objective_desc">To continuously grow as a technology leader, delivering scalable, reliable
+                    digital solutions that empower businesses. I aim to be a trusted technical partner, bridging the gap
+                    between complex network infrastructures and seamless user experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in" data-i18n="section_contact">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form fade-in-left"
+                    onsubmit="event.preventDefault(); alert('Message sent! (Demo only)');">
+                    <div class="form-group">
+                        <label for="name" data-i18n="label_name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="label_email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="label_message">Message</label>
+                        <textarea id="message" rows="5" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="btn_send">Send Message</button>
+                </form>
+
+                <div class="contact-info fade-in-right">
+                    <h3 data-i18n="contact_connect">Connect With Me</h3>
+                    <p data-i18n="contact_avail">I am currently available for freelance projects and consultation.</p>
+
+                    <div class="social-links">
+                        <a href="https://wa.me/249966108720" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                            WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/share/17izBb7hFq/" target="_blank" class="social-link"
+                            aria-label="Facebook">
+                            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.791-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                            Facebook
+                        </a>
+                        <a href="https://x.com/alshrbinyson?t=AXwSRGSA2b6avpydYUkIRg&s=09" target="_blank"
+                            class="social-link" aria-label="X">
+                            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                            X (Twitter)
+                        </a>
+                        <a href="https://github.com/alshrbiny" target="_blank" class="social-link" aria-label="GitHub">
+                            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://www.youtube.com/@alpha-sdn" target="_blank" class="social-link"
+                            aria-label="YouTube">
+                            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                            YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Maher Alshrbiny. <span data-i18n="footer_rights">All rights reserved.</span></p>
+
+            <div class="footer-controls">
+                <button id="lang-toggle" class="lang-btn">
+                    <span class="lang-text">العربية</span>
+                    <span class="lang-icon">🌐</span>
+                </button>
+                <a href="#hero" class="back-to-top" data-i18n="back_to_top">Back to Top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
